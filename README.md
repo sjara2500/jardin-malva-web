@@ -33,10 +33,16 @@ Para publicar la web de verdad: borrar `public/index.html`, renombrar
   se elige el monto (el diseño se pone solo), Para, De y mensaje, se genera un
   código de 8 dígitos (es el número de serie en Bsale) y se descarga o comparte
   la imagen (1080×1350). Incluye los pasos de Bsale para venderla y canjearla.
-- Está en jardinmalva.cl/giftcards. Lleva `noindex, nofollow` y no se enlaza
-  desde ninguna parte. No es privada: conviene protegerla con Cloudflare Access
-  (Zero Trust → Access → Applications → self-hosted, ruta `giftcards*`, solo los
-  correos del equipo).
+- Está en jardinmalva.cl/giftcards. Lleva `noindex, nofollow`, no se enlaza
+  desde ninguna parte y pide **contraseña**: la página se publica cifrada
+  (AES-GCM + PBKDF2) y solo se abre con la clave. «Recordar en este dispositivo»
+  guarda la llave en ese navegador; «Cerrar sesión en este equipo» la borra.
+- La contraseña y la fuente sin cifrar **no se suben nunca** (el repositorio es público).
+  Para editar la página o cambiar la contraseña:
+  `python3 herramientas/giftcards_cifrar.py descifrar /ruta/fuera/del/repo/fuente.html`,
+  editar esa fuente y `python3 herramientas/giftcards_cifrar.py cifrar /ruta/.../fuente.html`
+  (pide la contraseña; si es nueva, las sesiones recordadas tendrán que entrar otra vez).
+  Requiere `pip install cryptography`.
 - Diseño por monto: menos de $30.000 verde; $30.000–$49.999 malva; $50.000–$79.999
   malva con bordes dorados; $80.000–$99.999 negro; desde $100.000 negro y dorado.
 - Envío: «Compartir» (móvil) manda imagen y mensaje a WhatsApp, Gmail, etc.;
