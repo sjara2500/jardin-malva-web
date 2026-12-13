@@ -27,6 +27,27 @@ Dominio: https://jardinmalva.cl
 Para publicar la web de verdad: borrar `public/index.html`, renombrar
 `public/sitio.html` como `public/index.html` y subir el cambio a `main`.
 
+## Giftcards (`/giftcards`, uso interno)
+
+- `public/giftcards.html` — generador de giftcards de Navidad para el equipo:
+  se elige el monto (el diseño se pone solo), Para, De y mensaje, se genera un
+  código de 8 dígitos (es el número de serie en Bsale) y se descarga o comparte
+  la imagen (1080×1350). Incluye los pasos de Bsale para venderla y canjearla.
+- Está en jardinmalva.cl/giftcards. Lleva `noindex, nofollow` y no se enlaza
+  desde ninguna parte. No es privada: conviene protegerla con Cloudflare Access
+  (Zero Trust → Access → Applications → self-hosted, ruta `giftcards*`, solo los
+  correos del equipo).
+- Diseño por monto: menos de $30.000 verde; $30.000–$49.999 malva; $50.000–$79.999
+  malva con bordes dorados; $80.000–$99.999 negro; desde $100.000 negro y dorado.
+- Envío: «Compartir» (móvil) manda imagen y mensaje a WhatsApp, Gmail, etc.;
+  «Abrir en Gmail» y «Abrir WhatsApp» abren el mensaje escrito (la imagen se
+  adjunta a mano). La web no envía correos sola: haría falta un servidor.
+- Archivos: logo `public/assets/giftcard-logo-navidad.jpg`; fuentes
+  `public/assets/fonts/gc-*.woff2` (Cormorant Garamond 300 e itálicas, DM Sans 600
+  y Pinyon Script, licencia OFL, de Fontsource). El resto de fuentes son las de la web.
+- La misma herramienta existe como artefacto de Claude, que además envía por Gmail
+  con el conector: https://claude.ai/artifact/FacBieHtyk8BooHxYtDRrK
+
 ## Datos de contacto
 
 En `public/index.html` y en `public/sitio.html`, busca `DATOS DE CONTACTO`

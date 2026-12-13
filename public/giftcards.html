@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giftcards de Navidad · Jardín Malva</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/assets/favicon.png">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(/assets/fonts/gc-cormorant-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(/assets/fonts/cormorant.woff2) format("woff2");font-weight:400 600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(/assets/fonts/gc-cormorant-300-italic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(/assets/fonts/gc-cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/assets/fonts/dmsans.woff2) format("woff2");font-weight:400 500;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(/assets/fonts/gc-dmsans-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Pinyon Script";src:url(/assets/fonts/gc-pinyon.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5F0E6,#141d18);--card:light-dark(#FCFAF6,#1d2922);--ink:light-dark(#292D28,#ECE6DA);--soft:light-dark(#5d6357,#b5bdac);--green:#263D32;--line:light-dark(#d8cfbf,#3a4a40);--malva:light-dark(#6B5166,#d2bccd);--tint:light-dark(#EEE4EC,#2a2430);--btn:light-dark(#263D32,#A8B5A0);--btnink:light-dark(#FCFAF6,#141d18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+button,input,textarea{font:inherit;font-size:16px}
+button{min-height:44px;border-radius:999px;padding:0 20px;cursor:pointer;border:1.5px solid var(--btn);background:transparent;color:var(--ink)}
+button.pri{background:var(--btn);color:var(--btnink);font-weight:600}
+:focus-visible{outline:3px solid #B49AAF;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--green);color:#F5F0E6;padding:34px 0 30px}
+header small{color:#d9c6d5;font-size:15px}
+h1{font-size:clamp(36px,6vw,52px);margin-top:6px}
+header p{margin:10px 0 0;color:#cfd7c8;max-width:60ch}
+</style>
+<header><div class="wrap">
+<small>Jardín Malva · Uso interno del equipo</small>
+<h1>Giftcards de Navidad</h1>
+<p>Elige un diseño, crea la tarjeta, regístrala en Bsale y envíala por WhatsApp. Se canjea en el vivero.</p>
+</div></header>
+
+<style>
+.tool{display:grid;gap:28px;padding:28px 20px 44px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.tool{grid-template-columns:minmax(0,440px) minmax(0,1fr);align-items:start}.prev{position:sticky;top:20px}}
+.prev img{display:block;width:100%;max-width:440px;margin:0 auto;aspect-ratio:4/5;border-radius:6px;box-shadow:0 12px 34px rgba(20,30,25,.2);background:#263D32}
+.hint{font-size:14px;color:var(--soft);text-align:center;margin:10px auto 0;max-width:40ch}
+form{display:grid;gap:18px}
+label,.lab{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+input,textarea{width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button[aria-pressed=true]{background:var(--btn);color:var(--btnink);font-weight:600}
+.dz button{display:inline-flex;align-items:center;gap:9px;padding:0 18px 0 8px}
+.dz i{width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(0,0,0,.18);flex:none}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:500;margin:0;cursor:pointer}.chk input{width:22px;height:22px;padding:0;flex:none;margin-top:1px;accent-color:#263D32}.chk small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.code{display:flex;gap:8px}.code input{font-weight:600;letter-spacing:.12em}.code button{flex:none}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.note{font-size:14px;color:var(--soft);margin:-6px 0 0}
+#msg{min-height:170px;font-size:15px}
+#st{font-size:14px;color:var(--malva);min-height:1.4em;margin:-8px 0 0}
+.send{display:grid;gap:16px;padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.send h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:600;line-height:1.1}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row input{flex:1 1 200px}.row button,.row a{flex:none}
+a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;padding:0 20px;font-weight:600;text-decoration:none;background:var(--btn);color:var(--btnink)}
+.gs{font-size:14px;margin:6px 0 0;color:var(--malva);min-height:1.2em}.gs a{color:inherit}
+</style>
+<main class="wrap tool">
+<div class="prev">
+<img id="out" alt="Vista previa de la giftcard">
+<p class="hint">En el móvil, «Compartir» manda la imagen y el mensaje directo a WhatsApp, Gmail o donde elijas.</p>
+</div>
+<form id="f" autocomplete="off">
+<div>
+<span class="lab" id="lm">Monto</span>
+<div class="chips" role="group" aria-labelledby="lm" id="chips"></div>
+<input id="otro" type="text" inputmode="numeric" placeholder="Otro monto, p. ej. 40000" aria-label="Otro monto" style="margin-top:10px">
+</div>
+<div>
+<span class="lab" id="ld">Diseño <small style="font-weight:400;color:var(--soft)">· se elige solo según el monto; puedes cambiarlo</small></span>
+<div class="chips dz" role="group" aria-labelledby="ld" id="dz"></div>
+</div>
+<div class="two">
+<div><label for="para">Para</label><input id="para" maxlength="28" value="Camila"></div>
+<div><label for="de">De</label><input id="de" maxlength="28" value="Tomás"></div>
+</div>
+<div><label for="txt">Mensaje (opcional)</label><textarea id="txt" maxlength="110">Para que tu casa se llene de verde este año.</textarea></div>
+<p class="note">Para, De y Mensaje traen un ejemplo: cámbialos antes de enviar.</p>
+<label class="chk"><input type="checkbox" id="nom"><span>Nominativa<small>Se canjea solo con el carnet de la persona del campo «Para». Recomendada desde $100.000.</small></span></label>
+<div class="two">
+<div><label for="cod">Código = número de serie en Bsale</label><div class="code"><input id="cod" maxlength="14"><button type="button" id="nuevo">Nuevo</button></div></div>
+<div><label for="vence">Válida hasta</label><input id="vence" type="date"></div>
+</div>
+<div class="acts">
+<button type="button" class="pri" id="compartir" hidden>Compartir</button>
+<button type="button" class="pri" id="bajar">Descargar imagen</button>
+<button type="button" id="ccod">Copiar código</button>
+<button type="button" id="cmsg">Copiar mensaje</button>
+</div>
+<p id="st" role="status"></p>
+<div><label for="msg">Mensaje para enviar junto a la imagen</label><textarea id="msg" readonly></textarea></div>
+<section class="send" aria-labelledby="sh">
+<h3 id="sh">Enviar</h3>
+<div>
+<label for="gto">Por correo (Gmail de la tienda)</label>
+<div class="row"><input id="gto" type="email" inputmode="email" autocomplete="off" placeholder="correo@cliente.cl"><a class="btn" id="gml" href="https://mail.google.com/mail/?view=cm&amp;fs=1" target="_blank" rel="noopener">Abrir en Gmail</a></div>
+<p class="note" style="margin:6px 0 0">Abre un correo nuevo con el destinatario, el asunto y el mensaje escritos, en el Gmail con el que esté abierta la sesión. Adjunta la imagen descargada antes de enviarlo.</p>
+</div>
+<div>
+<label for="wtel">Por WhatsApp</label>
+<div class="row"><input id="wtel" type="tel" inputmode="tel" autocomplete="off" placeholder="9 1234 5678"><a class="btn" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Abrir WhatsApp</a></div>
+<p class="note" style="margin:6px 0 0">Abre el chat con el mensaje ya escrito. Para que la imagen vaya en el mismo envío, usa «Compartir» → WhatsApp.</p>
+</div>
+</section>
+</form>
+</main>
+
+<style>
+.how{background:var(--card);border-top:1px solid var(--line);padding:40px 0 52px}
+.how h2{font-size:clamp(30px,4.5vw,42px);color:var(--malva)}
+.how .lead{color:var(--soft);margin:8px 0 0;max-width:65ch}
+.cols{display:grid;gap:16px;margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cols section{background:var(--bg);border-radius:14px;padding:20px 22px}
+.cols h3{margin:0 0 6px;font-size:19px}
+.cols h3 span{font-weight:400;color:var(--soft);font-size:15px}
+.cols ol{margin:0;padding-left:20px}.cols li{margin:7px 0}
+.warn{margin-top:18px;padding:16px 20px;background:var(--tint);border-radius:12px}
+.warn ul{margin:0;padding-left:20px}.warn li{margin:5px 0}
+</style>
+<section class="how"><div class="wrap">
+<h2>Cómo se vende con Bsale</h2>
+<p class="lead">Bsale trae un módulo de Giftcard: se vende como un producto y se cobra como un medio de pago más.</p>
+<div class="cols">
+<section>
+<h3>Una vez <span>· 10 min</span></h3>
+<ol>
+<li>Bsale → <b>Productos → Productos → Giftcards → Agregar</b>.</li>
+<li>Crea una por monto: «Navidad $20.000», «$30.000», «$50.000», «$80.000» y «$100.000», con vigencia de <b>6 meses</b>.</li>
+<li>Si alguien pide otro monto, créala en el momento (1 min).</li>
+</ol>
+</section>
+<section>
+<h3>En cada venta <span>· 3 min</span></h3>
+<ol>
+<li>Cobra: en caja o por transferencia.</li>
+<li>Aquí: monto (el diseño se pone solo), Para, De y <b>Nuevo</b> código.</li>
+<li>Bsale → Giftcards → <b>⋯ → Recepcionar</b>: sucursal, la giftcard del monto y ese código como <b>número de serie</b>.</li>
+<li>Punto de venta → icono <b>giftcard</b> (abajo a la derecha) → código → <b>+</b> → emite <b>documento manual</b> (no boleta).</li>
+<li>Descarga la imagen y envíala por WhatsApp con el mensaje.</li>
+</ol>
+</section>
+<section>
+<h3>Cuando la canjean</h3>
+<ol>
+<li>Cobra la compra normal y elige el medio de pago <b>Giftcard</b>.</li>
+<li>Escribe el código y el monto a usar. Lo que sobre queda como saldo para otra visita.</li>
+<li>Si la tarjeta dice <b>Nominativa</b>, pide el carnet y comprueba que el nombre coincide con el de «Para».</li>
+<li>Esa venta va con su boleta normal, al precio de siempre.</li>
+</ol>
+</section>
+</div>
+<div class="warn"><ul>
+<li><b>El cliente no paga nada extra.</b> El precio de cada planta ya incluye IVA: una giftcard de $30.000 compra $30.000 en productos. El SII considera la giftcard un medio de pago, no una venta, así que la boleta se emite una sola vez, el día del canje. Confírmalo con el contador.</li>
+<li>Por WhatsApp, manda la tarjeta <b>solo cuando la transferencia ya esté en la cuenta</b>, no con un pantallazo.</li>
+<li>Se canjea solo en la tienda física: cada giftcard es una visita al vivero.</li>
+</ul></div>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const AM=[20000,30000,50000,80000,100000];
+const W=1080,H=1350;
+const SERIF='"Cormorant Garamond", Georgia, serif',SANS='"DM Sans", Arial, sans-serif',SCRIPT='"Pinyon Script", "Snell Roundhand", cursive';
+const DESIGNS={
+  crema:{name:'Crema',shadow:true,ring:'rgba(38,61,50,.4)',sw:'#F8F4EC',swb:'#c9c0ae',bg:'#F8F4EC',ink:'#263D32',sub:'#66705A',acc:'#86667F',soft:'#454B42',line:'rgba(38,61,50,.8)',line2:'rgba(38,61,50,.32)',frame:'rect',script:true,bot:{line:'#56664F',fill:'rgba(168,181,160,.3)',berry:'#B49AAF',lw:1.5}},
+  bosque:{name:'Verde',ring:'rgba(245,240,230,.45)',sw:'#263D32',swb:'#263D32',bg:'#263D32',ink:'#F5F0E6',sub:'#AEBBA5',acc:'#DCC7D7',soft:'rgba(245,240,230,.84)',line:'rgba(245,240,230,.55)',line2:'rgba(245,240,230,.2)',frame:'arch',script:false,bot:{line:'#C9D2C0',fill:'rgba(168,181,160,.16)',berry:'#C7A3BF',lw:1.5}},
+  fachada:{name:'Negro',ring:'rgba(243,238,228,.3)',sw:'#1B1D1A',swb:'#1B1D1A',bg:'#1B1D1A',ink:'#F3EEE4',sub:'#A8B5A0',acc:'#DCC3D5',soft:'rgba(243,238,228,.8)',line:'rgba(243,238,228,.26)',line2:'rgba(243,238,228,.12)',frame:'side',script:true,bot:{line:'rgba(233,228,218,.62)',fill:'rgba(168,181,160,.1)',berry:'#C9A3C0',lw:1.5}},
+  malva:{name:'Malva',sides:true,shadow:true,ring:'rgba(38,61,50,.35)',sw:'#EDE2EA',swb:'#b9a2b3',bg:'#EDE2EA',ink:'#263D32',sub:'#5C6650',acc:'#263D32',soft:'#3d443b',line:'rgba(38,61,50,.72)',line2:'rgba(38,61,50,.28)',frame:'arch',script:true,bot:{line:'#4C5C46',fill:'rgba(112,123,96,.18)',berry:'#9C7895',lw:1.5}}
+};
+/* plantas: más finas cuanto más alto el monto */
+DESIGNS.malva.bot={fir:'#5E6E52',euca:'#4C5C46',olive:'#717D60',eucaFill:'rgba(168,181,160,.32)',oliveFill:'rgba(112,123,96,.2)',berry:'#9C7895',hi:true,lw:1.5};
+DESIGNS.fachada.bot={fir:'rgba(168,181,160,.8)',euca:'rgba(243,238,228,.72)',olive:'rgba(201,210,192,.7)',eucaFill:'rgba(243,238,228,.07)',oliveFill:'rgba(168,181,160,.12)',berry:'#C9A3C0',hi:true,lw:1.5};
+DESIGNS.dorado=Object.assign({},DESIGNS.fachada,{name:'Negro y dorado',swb:'#C9A96A',gold:true,
+  bot:{fir:'GOLD',euca:'GOLD',olive:'rgba(243,238,228,.6)',eucaFill:'rgba(227,205,149,.1)',oliveFill:'rgba(243,238,228,.05)',berry:'#B98BB0',ring:'GOLD',hi:true,lw:1.6}});
+DESIGNS.malvaoro=Object.assign({},DESIGNS.malva,{name:'Malva y dorado',swb:'#C9A96A',gold:true,
+  bot:{fir:'#5E6E52',euca:'GOLD',olive:'#717D60',eucaFill:'rgba(201,172,110,.18)',oliveFill:'rgba(112,123,96,.2)',berry:'#8E6A88',ring:'GOLD',hi:true,goldLight:true,lw:1.5}});
+const ORDER=['bosque','malva','malvaoro','fachada','dorado','crema'];
+const designFor=a=>a>=100000?'dorado':a>=80000?'fachada':a>=50000?'malvaoro':a>=30000?'malva':'bosque';
+let amt=30000,design=designFor(amt),blob=null,url='',tm=0;
+const cv=document.createElement('canvas');cv.width=W;cv.height=H;
+const LOGO=new Image();LOGO.onload=()=>render();LOGO.src='/assets/giftcard-logo-navidad.jpg';
+const c=cv.getContext('2d');
+const fmt=n=>'$'+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const fecha=s=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return'';const [y,m,d]=s.split('-').map(Number);return d+' de '+MES[m-1]+' de '+y};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const nuevoCodigo=()=>{const a=new Uint32Array(2);crypto.getRandomValues(a);return String(1+a[0]%9)+String(a[1]%10000000).padStart(7,'0')};
+const say=t=>{$('st').textContent=t};
+
+/* --- dibujo --- */
+const F=(w,s,f,it)=>{c.font=(it?'italic ':'')+w+' '+s+'px '+f};
+function sp(t,x,y,s,al){const ch=[...t];const w=ch.map(k=>c.measureText(k).width);const tot=w.reduce((a,b)=>a+b,0)+s*(ch.length-1);let cx=al==='left'?x:x-tot/2;c.textAlign='left';ch.forEach((k,i)=>{c.fillText(k,cx,y);cx+=w[i]+s});c.textAlign='center';return tot}
+function fit(t,maxW,w,s,f,it,min){let z=s;F(w,z,f,it);while(c.measureText(t).width>maxW&&z>min){z-=2;F(w,z,f,it)}return z}
+function lines(t,maxW){const ws=t.split(/\s+/).filter(Boolean);const out=[];let l='';for(const w of ws){const t2=l?l+' '+w:w;if(c.measureText(t2).width>maxW&&l){out.push(l);l=w}else l=t2}if(l)out.push(l);return out.slice(0,3)}
+function hl(x1,y1,x2,y2,col,lw){c.strokeStyle=col;c.lineWidth=lw;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke()}
+function diamond(x,y,r,col){c.fillStyle=col;c.beginPath();c.moveTo(x,y-r);c.lineTo(x+r,y);c.lineTo(x,y+r);c.lineTo(x-r,y);c.closePath();c.fill()}
+function gold(light){const g=c.createLinearGradient(0,0,W,H);const k=light?['#8A6C34','#C2A266','#94763E','#C8AB6E','#8C6E37']:['#9A7B43','#E3CD95','#B4935A','#EAD8A4','#A2844B'];[0,.28,.5,.74,1].forEach((t,i)=>g.addColorStop(t,k[i]));return g}
+function archPath(x0,x1,top,bot){const r=(x1-x0)/2,cx=x0+r,cy=top+r;c.beginPath();c.moveTo(x0,bot);c.lineTo(x0,cy);c.arc(cx,cy,r,Math.PI,0);c.lineTo(x1,bot);c.closePath()}
+const qp=(a,q,b,t)=>{const u=1-t;return[u*u*a[0]+2*u*t*q[0]+t*t*b[0],u*u*a[1]+2*u*t*q[1]+t*t*b[1]]};
+const qa=(a,q,b,t)=>{const u=1-t;return Math.atan2(2*u*(q[1]-a[1])+2*t*(b[1]-q[1]),2*u*(q[0]-a[0])+2*t*(b[0]-q[0]))};
+function stem(a,q,b){c.beginPath();c.moveTo(a[0],a[1]);c.quadraticCurveTo(q[0],q[1],b[0],b[1]);c.stroke()}
+function vein(x1,y1,x2,y2){c.save();c.globalAlpha*=.55;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();c.restore()}
+function olive(x,y,a,L,st){c.save();c.translate(x,y);c.rotate(a);c.beginPath();c.moveTo(0,0);c.bezierCurveTo(L*.3,-L*.24,L*.75,-L*.2,L,0);c.bezierCurveTo(L*.75,L*.2,L*.3,L*.24,0,0);c.fillStyle=st.fill;c.fill();c.stroke();vein(L*.1,0,L*.82,0);c.restore()}
+function coin(x,y,a,r,st){c.save();c.translate(x,y);c.rotate(a);c.beginPath();c.moveTo(0,0);c.lineTo(r*.4,0);c.stroke();c.beginPath();c.ellipse(r*1.4,0,r,r*.86,0,0,Math.PI*2);c.fillStyle=st.fill;c.fill();c.stroke();vein(r*.45,0,r*2.1,0);c.restore()}
+function euca(a,q,b,n,r,st){stem(a,q,b);for(let i=1;i<=n;i++){const t=i/(n+.6),p=qp(a,q,b,t),g=qa(a,q,b,t),z=r*(1-t*.45);coin(p[0],p[1],g-1.15,z,st);coin(p[0],p[1],g+1.15,z*.92,st)}const g=qa(a,q,b,1);coin(b[0],b[1],g,r*.5,st)}
+function oliveStem(a,q,b,n,L,st){stem(a,q,b);for(let i=1;i<=n;i++){const t=i/(n+.5),p=qp(a,q,b,t),g=qa(a,q,b,t);olive(p[0],p[1],g+(i%2?-.55:.55),L*(1-t*.4),st)}olive(b[0],b[1],qa(a,q,b,1),L*.55,st)}
+function fir(a,q,b,n,len,st){stem(a,q,b);for(let i=2;i<=n;i++){const t=i/(n+1),p=qp(a,q,b,t),g=qa(a,q,b,t),l=len*(1-t*.55);for(const s of[-.7,.7]){c.beginPath();c.moveTo(p[0],p[1]);c.lineTo(p[0]+Math.cos(g+s)*l,p[1]+Math.sin(g+s)*l);c.stroke()}}}
+/* dorado en coordenadas del ramo: brillo que recorre la rama */
+function leafGold(light){const g=c.createLinearGradient(-10,-100,240,40);const k=light?['#8A6C34','#C2A266','#94763E','#C8AB6E','#8C6E37']:['#A3864C','#EAD8A4','#B99A5F','#E3CD95','#9A7B43'];[0,.3,.5,.75,1].forEach((t,i)=>g.addColorStop(t,k[i]));return g}
+const paint=(v,st)=>v==='GOLD'?leafGold(st.goldLight):v;
+function berries(pts,r,st,lw){for(const [x,y] of pts){c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=st.berry;c.fill();
+  if(st.ring){c.save();c.strokeStyle=paint(st.ring,st);c.lineWidth=lw||1.2;c.globalAlpha=.9;c.stroke();c.restore()}
+  if(st.hi){c.beginPath();c.arc(x-r*.32,y-r*.32,r*.24,0,Math.PI*2);c.fillStyle='rgba(255,255,255,.32)';c.fill()}}}
+/* un ramo en coordenadas locales: sale del origen hacia la derecha */
+function spray(x,y,rot,s,flip,st){
+  c.save();c.translate(x,y);c.rotate(rot);c.scale(flip?-s:s,s);
+  c.lineWidth=st.lw/s;c.lineCap='round';c.lineJoin='round';
+  c.strokeStyle=paint(st.fir||st.line,st);fir([0,0],[90,22],[205,34],18,24,st);
+  c.strokeStyle=paint(st.euca||st.line,st);euca([0,0],[100,-26],[235,-18],5,13,{fill:st.eucaFill||st.fill});
+  c.strokeStyle=paint(st.olive||st.line,st);oliveStem([4,-4],[70,-58],[160,-92],5,36,{fill:st.oliveFill||st.fill});
+  berries([[30,6],[44,-4],[40,14],[118,-58]],5.2,st,1.1/s);
+  c.restore();
+}
+function crest(cx,y,s,st){spray(cx+6,y,-.05,s,false,st);spray(cx-6,y,.05,s,true,st);berries([[cx,y+4],[cx-12,y-6],[cx+12,y-6],[cx,y-16]],6,st,1.1)}
+
+function data(){return{p:$('para').value.trim(),d:$('de').value.trim(),m:$('txt').value.trim(),cod:$('cod').value.trim(),v:$('vence').value}}
+const codeShow=k=>/^\d{8}$/.test(k)?k.slice(0,4)+' '+k.slice(4):(k||'—');
+
+function centered(P,D){
+  const st=P.bot,G=P.gold?gold(true):null;c.fillStyle=P.bg;c.fillRect(0,0,W,H);
+  if(P.frame==='rect'){c.strokeStyle=P.line;c.lineWidth=1.5;c.strokeRect(44,44,W-88,H-88);c.strokeStyle=P.line2;c.lineWidth=1;c.strokeRect(57,57,W-114,H-114)}
+  else if(G){c.strokeStyle=G;c.lineWidth=1.6;c.strokeRect(44,44,W-88,H-88);c.lineWidth=.8;c.strokeRect(56,56,W-112,H-112);for(const [x,y] of [[56,56],[W-56,56],[56,H-56],[W-56,H-56]])diamond(x,y,6,G);
+    c.lineWidth=1.1;archPath(100,980,96,1284);c.stroke()}
+  else{c.strokeStyle=P.line;c.lineWidth=1.5;archPath(100,980,96,1284);c.stroke();c.strokeStyle=P.line2;c.lineWidth=1;archPath(114,966,110,1270);c.stroke()}
+  const arch=P.frame==='arch',ly=arch?250:222,lr=arch?108:112;
+  if(P.sides){spray(170,580,1.67,.8,true,st);spray(910,580,-1.67,.8,false,st)}
+  else{const s2=arch?.6:.85,wy=ly+(arch?14:6);spray(W/2+lr+20,wy,-.1,s2,false,st);spray(W/2-lr-20,wy,.1,s2,true,st)}
+  c.textAlign='center';c.textBaseline='alphabetic';
+  if(!logo(W/2,ly,lr,P,G)){c.fillStyle=P.ink;F(500,44,SERIF);sp('JARDÍN MALVA',W/2,ly+20,12);c.fillStyle=P.sub;F(500,15,SANS);sp('VIVERO BOUTIQUE',W/2,ly+58,7)}
+  if(P.script){c.fillStyle=P.acc;F(400,92,SCRIPT);c.fillText('Feliz Navidad',W/2,464);c.fillStyle=P.sub;F(500,16,SANS);sp('TARJETA DE REGALO',W/2,530,8)}
+  else{c.fillStyle=P.acc;F(300,68,SERIF,true);c.fillText('Tarjeta de regalo',W/2,458);c.fillStyle=P.sub;F(500,16,SANS);sp('NAVIDAD 2026',W/2,510,8)}
+  c.fillStyle=P.ink;fit(fmt(amt),P.frame==='arch'?700:800,300,214,SERIF,false,110);c.fillText(fmt(amt),W/2,702);
+  hl(W/2-78,778,W/2-16,778,G||P.line,1);hl(W/2+16,778,W/2+78,778,G||P.line,1);diamond(W/2,778,5,G||(P.acc==='#263D32'?'#9C7895':P.acc));
+  let y=names(D,W/2,[W/2-205,W/2+205],838,'center',P);
+  msg(D.m,W/2,y,760,'center',P);
+  code(D.cod,W/2,1112,'center',P,G);
+  foot(D.v,W/2,'center',P);
+}
+function names(D,cx,xs2,y,al,P){
+  const it=[['PARA',D.p],['DE',D.d]].filter(i=>i[1]);if(!it.length)return y-20;
+  const xs=it.length===2?xs2:[al==='left'?xs2[0]:cx],mw=it.length===2?(al==='left'?270:370):(al==='left'?560:760);
+  it.forEach(([lab,n],i)=>{c.textAlign=al;c.fillStyle=P.sub;F(500,14,SANS);sp(lab,xs[i],y,5,al);c.fillStyle=P.ink;fit(n,mw,400,48,SERIF,true,28);c.textAlign=al;c.fillText(n,xs[i],y+54)});
+  if(it.length===2&&al!=='left')hl(cx,y-16,cx,y+64,P.line2,1);
+  c.textAlign='center';return y+128;
+}
+function msg(m,x,y,mw,al,P){if(!m)return;c.fillStyle=P.soft;F(400,33,SERIF,true);c.textAlign=al;for(const l of lines('“'+m+'”',mw)){c.fillText(l,x,y);y+=42}c.textAlign='center'}
+function code(k,x,y,al,P,G){
+  c.fillStyle=P.sub;F(500,14,SANS);
+  if(al==='left'){sp('CÓDIGO',x,y,5,'left')}else{sp('CÓDIGO',x,y,5);hl(x-150,y-5,x-62,y-5,G||P.line2,1);hl(x+62,y-5,x+150,y-5,G||P.line2,1)}
+  c.fillStyle=P.ink;F(500,36,SANS);sp(codeShow(k),x,y+50,10,al);
+}
+function foot(v,x,al,P){const nom=$('nom').checked;c.textAlign=al;c.fillStyle=P.sub;F(400,18,SANS);c.fillText((fecha(v)?'Válida hasta el '+fecha(v)+' · ':'')+(nom?'Nominativa: se canjea con carnet':'Se canjea en el vivero'),x,1214);F(400,15,SANS);c.globalAlpha=.85;c.fillText('Ernesto Pinto Lagarrigue 793, San Pedro de la Paz · @jardin.malva',x,1248);c.globalAlpha=1;c.textAlign='center'}
+
+function editorial(P,D){
+  const st=P.bot,X=124;c.fillStyle=P.bg;c.fillRect(0,0,W,H);
+  const G=P.gold?gold():null;
+  if(G){c.strokeStyle=G;c.lineWidth=1.6;c.strokeRect(44,44,W-88,H-88);c.lineWidth=.8;c.strokeRect(56,56,W-112,H-112);for(const [x,y] of [[56,56],[W-56,56],[56,H-56],[W-56,H-56]])diamond(x,y,6,G)}
+  else{c.strokeStyle=P.line;c.lineWidth=1;c.strokeRect(48,48,W-96,H-96)}
+  spray(1004,1296,-1.98,2.25,false,st);
+  spray(1010,62,2.28,1.6,false,st);
+  c.textBaseline='alphabetic';
+  if(!logo(X+96,198,96,P,G)){c.fillStyle=P.ink;F(500,40,SERIF);sp('JARDÍN MALVA',X,176,10,'left');c.fillStyle=P.sub;F(500,14,SANS);sp('VIVERO BOUTIQUE',X+2,212,6,'left')}
+  c.textAlign='left';c.fillStyle=P.acc;F(400,96,SCRIPT);c.fillText('Feliz Navidad',X-6,432);
+  c.fillStyle=P.sub;F(500,16,SANS);sp('TARJETA DE REGALO',X+2,502,8,'left');
+  c.textAlign='left';c.fillStyle=P.ink;fit(fmt(amt),590,300,206,SERIF,false,110);c.fillText(fmt(amt),X-8,686);
+  hl(X,760,X+86,760,G||P.acc,1);diamond(X+100,760,5,G||P.acc);
+  let y=names(D,X,[X,X+300],830,'left',P);
+  msg(D.m,X,y,520,'left',P);
+  if(G)hl(X,1074,X+330,1074,G,.8);
+  code(D.cod,X,1112,'left',P);
+  foot(D.v,X,'left',P);
+}
+/* logo de Navidad: disco recortado, con un aro fino (doble y dorado en las tarjetas con oro) */
+function logo(x,y,r,P,G){
+  if(!(LOGO.complete&&LOGO.naturalWidth))return false;
+  if(P.shadow){c.save();c.shadowColor='rgba(38,61,50,.26)';c.shadowBlur=24;c.shadowOffsetY=8;c.fillStyle='#123826';c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();c.restore()}
+  c.save();c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.clip();const k=r/.985;c.drawImage(LOGO,x-k,y-k,2*k,2*k);c.restore();
+  if(G){c.strokeStyle=G;c.lineWidth=1.6;c.beginPath();c.arc(x,y,r+9,0,Math.PI*2);c.stroke();c.lineWidth=.8;c.beginPath();c.arc(x,y,r+15,0,Math.PI*2);c.stroke()}
+  else{c.strokeStyle=P.ring||P.line;c.lineWidth=1.2;c.beginPath();c.arc(x,y,r+9,0,Math.PI*2);c.stroke()}
+  return true;
+}
+function draw(){const P=DESIGNS[design],D=data();c.save();c.globalAlpha=1;if(P.frame==='side')editorial(P,D);else centered(P,D);c.restore()}
+
+function toBlob(){return new Promise(r=>cv.toBlob(r,'image/png'))}
+async function render(){clearTimeout(tm);tm=0;draw();const b=await toBlob();if(!b)return;blob=b;if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(b);$('out').src=url}
+function msgUpd(){const D=data();
+  $('msg').value='¡Hola! Aquí está la giftcard de Jardín Malva'+(D.p?' para '+D.p:'')+' 🌿\n\nMonto: '+fmt(amt)+'\nCódigo: '+D.cod+'\n'+(fecha(D.v)?'Válida hasta el '+fecha(D.v)+'.\n':'')+'\nSe canjea en el vivero (Ernesto Pinto Lagarrigue 793, San Pedro de la Paz): muestra esta imagen o el código en caja. Se puede usar en varias compras hasta agotar el saldo.'+($('nom').checked?'\nEs nominativa: se canjea presentando el carnet de '+(D.p||'quien la recibe')+'.':'')+'\n\n¡Feliz Navidad!'}
+function upd(){clearTimeout(tm);tm=setTimeout(render,120);msgUpd();waUpd();gmUpd()}
+function mark(){for(const b of $('chips').children)b.setAttribute('aria-pressed',String(+b.dataset.v===amt));for(const b of $('dz').children)b.setAttribute('aria-pressed',String(b.dataset.d===design))}
+
+$('dz').innerHTML=ORDER.map(k=>{const v=DESIGNS[k];return'<button type="button" data-d="'+k+'" aria-pressed="false"><i style="background:'+v.sw+';border-color:'+v.swb+'"></i>'+v.name+'</button>'}).join('');
+$('chips').innerHTML=AM.map(v=>'<button type="button" data-v="'+v+'" aria-pressed="false">'+fmt(v)+'</button>').join('');
+mark();
+$('dz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;design=b.dataset.d;mark();upd()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;amt=+b.dataset.v;design=designFor(amt);$('otro').value='';mark();upd()});
+$('otro').addEventListener('input',()=>{const v=parseInt($('otro').value.replace(/\D/g,''),10);if(v>0){amt=v;design=designFor(amt);mark();upd()}});
+$('nom').addEventListener('change',upd);
+for(const id of ['para','de','txt','vence'])$(id).addEventListener('input',upd);
+$('cod').addEventListener('input',()=>{const el=$('cod');const v=el.value.replace(/\s/g,'');if(v!==el.value)el.value=v;upd()});
+$('nuevo').addEventListener('click',()=>{$('cod').value=nuevoCodigo();upd();say('Código nuevo. Úsalo como número de serie al recepcionar en Bsale.')});
+$('f').addEventListener('submit',e=>e.preventDefault());
+
+async function copy(t,el,ok){try{await navigator.clipboard.writeText(t);say(ok)}catch(e){el.focus();el.select();say('Texto seleccionado: cópialo con Copiar del teclado.')}}
+$('ccod').addEventListener('click',()=>copy($('cod').value.trim(),$('cod'),'Código copiado.'));
+$('cmsg').addEventListener('click',()=>copy($('msg').value,$('msg'),'Mensaje copiado.'));
+async function fresh(){if(tm||!blob)await render();return blob}
+$('bajar').addEventListener('click',async()=>{
+  const b=await fresh();if(!b)return;const u=URL.createObjectURL(b),a=document.createElement('a');
+  a.href=u;a.download=fname();document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);say('Imagen descargada.');
+});
+$('compartir').addEventListener('click',async()=>{
+  const b=await fresh();if(!b)return;const f=new File([b],fname(),{type:'image/png'});
+  try{await navigator.share({files:[f],text:$('msg').value,title:'Giftcard Jardín Malva'});say('Listo.')}
+  catch(e){if(e&&e.name==='AbortError')say('Compartir cancelado.');else say('No se pudo compartir: usa «Descargar imagen».')}
+});
+
+/* --- enviar --- */
+const esc=t=>String(t).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const fname=()=>'Giftcard Jardin Malva '+($('cod').value.trim().replace(/[^0-9A-Za-z_-]/g,'')||'sin codigo')+'.png';
+function waNum(v){let d=v.replace(/\D/g,'');if(d.length===9&&d[0]==='9')d='56'+d;else if(d.length===8)d='569'+d;return d}
+function waUpd(){$('wa').href='https://wa.me/'+waNum($('wtel').value)+'?text='+encodeURIComponent($('msg').value)}
+$('wtel').addEventListener('input',waUpd);
+function gmUpd(){const D=data(),to=$('gto').value.trim();
+  $('gml').href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+encodeURIComponent('Una giftcard de Jardín Malva'+(D.p?' para '+D.p:'')+' 🌿')+'&body='+encodeURIComponent($('msg').value)}
+$('gto').addEventListener('input',gmUpd);
+try{const t=new File([new Blob(['x'],{type:'image/png'})],'t.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[t]})){$('compartir').hidden=false;$('bajar').classList.remove('pri')}}catch(e){}
+const hoy=new Date(),fin=new Date(hoy.getFullYear(),hoy.getMonth()+6,hoy.getDate());
+$('vence').value=iso(fin);
+$('cod').value=nuevoCodigo();
+msgUpd();waUpd();gmUpd();render();
+if(document.fonts){Promise.all(['300 200px "Cormorant Garamond"','italic 300 68px "Cormorant Garamond"','italic 400 48px "Cormorant Garamond"','500 44px "Cormorant Garamond"','400 92px "Pinyon Script"','400 18px "DM Sans"','500 36px "DM Sans"'].map(f=>document.fonts.load(f))).catch(()=>{}).then(render);document.fonts.ready.then(render)}
+}
+</script>
+</body>
+</html>
